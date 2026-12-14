@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RuntimeIdentifier>osx-arm64</RuntimeIdentifier>
+    <AssemblyName>Vision</AssemblyName>
+    <RootNamespace>Vision.Mac</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+    <NativeLibraryPath>$(MSBuildProjectDirectory)/$(BaseIntermediateOutputPath)libvisionmac.dylib</NativeLibraryPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="12.2.1" />
+    <PackageReference Include="Avalonia.Desktop" Version="12.2.1" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.2.1" />
+    <!-- Newer than on Windows: 1.24 splits the CoreML model into many pieces and is no faster than the CPU. -->
+    <PackageReference Include="Microsoft.ML.OnnxRuntime" Version="1.32.0" />
+    <PackageReference Include="OpenCvSharp4.runtime.osx.arm64" Version="4.14.0.20261127" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Vision.Core\Vision.Core.csproj" />
+    <AvaloniaResource Include="Assets\**" />
+  </ItemGroup>
+
+  <!-- AVFoundation / CoreMediaIO bridge. Needs only the Xcode Command Line Tools. -->
+  <Target Name="BuildNativeLibrary" BeforeTargets="AssignTargetPaths"
+          Inputs="Native\visionmac.m" Outputs="$(NativeLibraryPath)" Condition="$([MSBuild]::IsOSPlatform('OSX'))">
+    <MakeDir Directories="$(BaseIntermediateOutputPath)" />
+    <Exec Command="clang -dynamiclib -arch arm64 -mmacosx-version-min=13.0 -O2 -fobjc-arc -fvisibility=hidden -framework AVFoundation -framework Accelerate -framework CoreMedia -framework CoreVideo -framework CoreMediaIO -framework Foundation -framework ServiceManagement -install_name @rpath/libvisionmac.dylib &quot;$(MSBuildProjectDirectory)/Native/visionmac.m&quot; -o &quot;$(NativeLibraryPath)&quot;" />
+  </Target>
+
+  <ItemGroup Condition="$([MSBuild]::IsOSPlatform('OSX'))">
+    <None Include="$(NativeLibraryPath)" Link="libvisionmac.dylib" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

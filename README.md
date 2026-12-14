@@ -7,7 +7,7 @@
 
 **English** | [Polski](README.pl.md)
 
-Turn your Android phone - or any webcam - into a smarter camera for your Windows PC, with custom backgrounds and 13 teleport effects.
+Turn your Android phone - or any webcam - into a smarter camera for your Windows PC or Mac, with custom backgrounds and 13 teleport effects.
 
 Vision streams video from your phone's camera over Wi-Fi to your computer, where it appears as a regular webcam ("DirectShow Softcam") in Teams, Zoom, Discord, OBS, or any browser.
 
@@ -39,7 +39,29 @@ Vision streams video from your phone's camera over Wi-Fi to your computer, where
 | Speed Force | The Flash |
 | Jack Out | The Matrix |
 
+## macOS
+
+The macOS app has the same features as the Windows one. The differences:
+
+- **Requirements:** Apple Silicon, macOS 14 or later.
+- **Virtual camera:** Vision sends video to the camera that ships with [OBS Studio](https://obsproject.com) (version 30 or later). One-time setup: install OBS, open it, click **Start Virtual Camera**, allow the extension in System Settings, then quit OBS. Choose **OBS Virtual Camera** in Teams, Zoom or Discord. OBS and Vision cannot feed the camera at the same time, and Vision cannot show whether an app is using it.
+- **Camera access:** macOS asks the first time you select a camera. You can change it later in *System Settings → Privacy & Security → Camera*.
+- **Phone:** video arrives on TCP port 5002, because AirPlay Receiver uses 5000. The phone finds the port by itself.
+- **Background removal** runs on the GPU through CoreML, or on the CPU.
+- **Your files** are in `~/Library/Application Support/Vision`.
+
+To build the app you need the .NET SDK from `global.json` and the Xcode Command Line Tools:
+
+```bash
+installer/macos/build-app.sh
+```
+
+The result is `artifacts/mac/Vision.app`. It has a local (ad-hoc) signature. To give it to other people, sign it with a Developer ID (`CODESIGN_IDENTITY`) and notarize it.
+
 ## Requirements
+
+For Windows:
+
 
 | | Minimum |
 |---|---|
@@ -125,12 +147,14 @@ regsvr32 third_party\softcam\softcam.dll
 ```
 src/
   Vision.Protocol/   shared protocol for phone and computer (frames, discovery, ports)
-  Vision.Desktop/    Windows application (WPF, MVVM): phone and local cameras, virtual camera, backgrounds, effects
+  Vision.Core/       code shared by the computer apps: video pipeline, effects, backgrounds, networking, view models
+  Vision.Desktop/    Windows application (WPF): window, local cameras, Softcam virtual camera
+  Vision.Mac/        macOS application (Avalonia): window, AVFoundation cameras, OBS virtual camera
   Vision.Mobile/     Android application (.NET MAUI, CameraX): camera capture and video streaming
 tests/               unit tests
 tools/               developer tools (e.g. Vision.TestSender: sends test video without a phone)
 third_party/         third-party libraries bundled with the application
-installer/           Windows installer script
+installer/           Windows installer script and macOS app build script
 docs/                documentation
 ```
 

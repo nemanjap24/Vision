@@ -1,0 +1,191 @@
+<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Styles.Resources>
+        <SolidColorBrush x:Key="AccentBrush" Color="#512BD4" />
+        <SolidColorBrush x:Key="AccentHoverBrush" Color="#6A46E0" />
+        <SolidColorBrush x:Key="AccentPressedBrush" Color="#3F1FAE" />
+        <SolidColorBrush x:Key="SurfaceBrush" Color="#1C1C1C" />
+        <SolidColorBrush x:Key="RaisedBrush" Color="#262626" />
+        <SolidColorBrush x:Key="HairlineBrush" Color="#2A2A2A" />
+        <SolidColorBrush x:Key="MutedTextBrush" Color="#AAAAAA" />
+    </Styles.Resources>
+
+    <Style Selector="Path.icon">
+        <Setter Property="StrokeThickness" Value="1.7" />
+        <Setter Property="StrokeLineCap" Value="Round" />
+        <Setter Property="StrokeJoin" Value="Round" />
+        <Setter Property="Stretch" Value="Uniform" />
+        <Setter Property="Width" Value="17" />
+        <Setter Property="Height" Value="17" />
+    </Style>
+
+    <Style Selector="Button Path.icon">
+        <Setter Property="Stroke" Value="{Binding $parent[Button].Foreground}" />
+    </Style>
+
+    <!-- All buttons share one flat template; the classes only change colors and sizes. -->
+    <Style Selector="Button.flat">
+        <Setter Property="Background" Value="Transparent" />
+        <Setter Property="Foreground" Value="#DDDDDD" />
+        <Setter Property="Cursor" Value="Hand" />
+        <Setter Property="HorizontalContentAlignment" Value="Center" />
+        <Setter Property="VerticalContentAlignment" Value="Center" />
+        <Setter Property="CornerRadius" Value="8" />
+        <Setter Property="FontSize" Value="13" />
+        <Setter Property="Template">
+            <ControlTemplate>
+                <ContentPresenter x:Name="Root"
+                                  Background="{TemplateBinding Background}" Foreground="{TemplateBinding Foreground}"
+                                  BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}"
+                                  CornerRadius="{TemplateBinding CornerRadius}" Padding="{TemplateBinding Padding}"
+                                  Content="{TemplateBinding Content}" ContentTemplate="{TemplateBinding ContentTemplate}"
+                                  HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                  VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}" />
+            </ControlTemplate>
+        </Setter>
+    </Style>
+    <Style Selector="Button.flat:pointerover">
+        <Setter Property="Background" Value="#333333" />
+        <Setter Property="Foreground" Value="White" />
+    </Style>
+    <Style Selector="Button.flat:disabled">
+        <Setter Property="Opacity" Value="0.5" />
+    </Style>
+    <Style Selector="Button.tool">
+        <Setter Property="Width" Value="34" />
+        <Setter Property="Height" Value="34" />
+        <Setter Property="Padding" Value="0" />
+    </Style>
+    <Style Selector="Button.rail">
+        <Setter Property="Width" Value="40" />
+        <Setter Property="Height" Value="40" />
+        <Setter Property="Padding" Value="0" />
+        <Setter Property="CornerRadius" Value="10" />
+        <Setter Property="Foreground" Value="{StaticResource MutedTextBrush}" />
+    </Style>
+    <Style Selector="Button.rail.active, Button.rail.active:pointerover">
+        <Setter Property="Background" Value="{StaticResource AccentBrush}" />
+        <Setter Property="Foreground" Value="White" />
+    </Style>
+    <Style Selector="Button.accent">
+        <Setter Property="Background" Value="{StaticResource AccentBrush}" />
+        <Setter Property="Foreground" Value="White" />
+        <Setter Property="CornerRadius" Value="10" />
+        <Setter Property="Padding" Value="12,8" />
+    </Style>
+    <Style Selector="Button.accent:pointerover">
+        <Setter Property="Background" Value="{StaticResource AccentHoverBrush}" />
+    </Style>
+    <Style Selector="Button.accent:pressed">
+        <Setter Property="Background" Value="{StaticResource AccentPressedBrush}" />
+    </Style>
+    <Style Selector="Button.secondary">
+        <Setter Property="Background" Value="{StaticResource RaisedBrush}" />
+        <Setter Property="Foreground" Value="White" />
+        <Setter Property="BorderBrush" Value="#3A3A3A" />
+        <Setter Property="BorderThickness" Value="1" />
+        <Setter Property="CornerRadius" Value="10" />
+        <Setter Property="Padding" Value="12,8" />
+        <Setter Property="HorizontalContentAlignment" Value="Left" />
+    </Style>
+
+    <Style Selector="ComboBox">
+        <Setter Property="Background" Value="{StaticResource RaisedBrush}" />
+        <Setter Property="BorderBrush" Value="#3A3A3A" />
+        <Setter Property="CornerRadius" Value="10" />
+        <Setter Property="FontSize" Value="13" />
+        <Setter Property="HorizontalAlignment" Value="Stretch" />
+    </Style>
+
+    <Style Selector="ListBox.tiles">
+        <Setter Property="Background" Value="Transparent" />
+        <Setter Property="BorderThickness" Value="0" />
+        <Setter Property="Padding" Value="0" />
+        <Setter Property="ScrollViewer.HorizontalScrollBarVisibility" Value="Disabled" />
+        <Setter Property="ItemsPanel">
+            <ItemsPanelTemplate>
+                <WrapPanel />
+            </ItemsPanelTemplate>
+        </Setter>
+    </Style>
+    <Style Selector="ListBox.tiles > ListBoxItem">
+        <Setter Property="Margin" Value="4" />
+        <Setter Property="Padding" Value="3" />
+        <Setter Property="CornerRadius" Value="8" />
+        <Setter Property="Cursor" Value="Hand" />
+        <Setter Property="Template">
+            <ControlTemplate>
+                <Border x:Name="Frame" Background="{StaticResource RaisedBrush}" BorderBrush="Transparent"
+                        BorderThickness="2" CornerRadius="{TemplateBinding CornerRadius}" Padding="{TemplateBinding Padding}">
+                    <ContentPresenter Content="{TemplateBinding Content}"
+                                      ContentTemplate="{TemplateBinding ContentTemplate}" />
+                </Border>
+            </ControlTemplate>
+        </Setter>
+    </Style>
+    <Style Selector="ListBox.tiles > ListBoxItem:pointerover /template/ Border#Frame">
+        <Setter Property="BorderBrush" Value="#555555" />
+    </Style>
+    <Style Selector="ListBox.tiles > ListBoxItem:selected /template/ Border#Frame">
+        <Setter Property="BorderBrush" Value="{StaticResource AccentHoverBrush}" />
+    </Style>
+
+    <Style Selector="TextBlock.panelTitle">
+        <Setter Property="Foreground" Value="White" />
+        <Setter Property="FontSize" Value="15" />
+        <Setter Property="FontWeight" Value="SemiBold" />
+        <Setter Property="TextWrapping" Value="Wrap" />
+        <Setter Property="Margin" Value="4,0,0,10" />
+    </Style>
+    <Style Selector="TextBlock.section">
+        <Setter Property="Foreground" Value="{StaticResource MutedTextBrush}" />
+        <Setter Property="FontSize" Value="12" />
+        <Setter Property="TextWrapping" Value="Wrap" />
+        <Setter Property="Margin" Value="4,14,0,6" />
+    </Style>
+    <Style Selector="TextBlock.section.first">
+        <Setter Property="Margin" Value="4,0,0,6" />
+    </Style>
+    <Style Selector="TextBlock.body">
+        <Setter Property="Foreground" Value="#CCCCCC" />
+        <Setter Property="FontSize" Value="12" />
+        <Setter Property="TextWrapping" Value="Wrap" />
+        <Setter Property="Margin" Value="4,0,4,4" />
+    </Style>
+    <Style Selector="CheckBox">
+        <Setter Property="Foreground" Value="White" />
+        <Setter Property="FontSize" Value="13" />
+        <Setter Property="Margin" Value="4,0" />
+        <Setter Property="MinHeight" Value="28" />
+        <Setter Property="ContentTemplate">
+            <DataTemplate x:DataType="x:String">
+                <TextBlock Text="{Binding}" TextWrapping="Wrap" />
+            </DataTemplate>
+        </Setter>
+    </Style>
+
+    <!-- Virtual camera badge in the title bar. -->
+    <Style Selector="Border.badge">
+        <Setter Property="Background" Value="#3A1A1A" />
+        <Setter Property="CornerRadius" Value="10" />
+        <Setter Property="Padding" Value="10,6" />
+        <Setter Property="TextElement.Foreground" Value="#F59A9A" />
+    </Style>
+    <Style Selector="Border.badge Path.icon">
+        <Setter Property="Stroke" Value="#F59A9A" />
+    </Style>
+    <Style Selector="Border.badge.ready">
+        <Setter Property="Background" Value="{StaticResource RaisedBrush}" />
+        <Setter Property="TextElement.Foreground" Value="#CCCCCC" />
+    </Style>
+    <Style Selector="Border.badge.ready Path.icon">
+        <Setter Property="Stroke" Value="#CCCCCC" />
+    </Style>
+
+    <Style Selector="Ellipse.status">
+        <Setter Property="Fill" Value="#E74C3C" />
+    </Style>
+    <Style Selector="Ellipse.status.on">
+        <Setter Property="Fill" Value="#2ECC71" />
+    </Style>
+</Styles>

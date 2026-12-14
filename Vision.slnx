@@ -1,10 +1,13 @@
 <Solution>
   <Folder Name="/src/">
+    <Project Path="src/Vision.Core/Vision.Core.csproj" />
     <Project Path="src/Vision.Desktop/Vision.Desktop.csproj" />
+    <Project Path="src/Vision.Mac/Vision.Mac.csproj" />
     <Project Path="src/Vision.Mobile/Vision.Mobile.csproj" />
     <Project Path="src/Vision.Protocol/Vision.Protocol.csproj" />
   </Folder>
   <Folder Name="/tests/">
+    <Project Path="tests/Vision.Core.Tests/Vision.Core.Tests.csproj" />
     <Project Path="tests/Vision.Protocol.Tests/Vision.Protocol.Tests.csproj" />
   </Folder>
   <Folder Name="/tools/">

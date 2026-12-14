@@ -7,7 +7,7 @@ using Vision.Desktop.Localization;
 
 namespace Vision.Desktop.VirtualCam;
 
-public sealed class SoftcamCamera : IDisposable
+public sealed class SoftcamCamera : IVirtualCamera
 {
     private readonly nint _handle;
     private readonly Lock _lock = new();

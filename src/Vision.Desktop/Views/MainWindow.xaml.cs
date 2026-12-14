@@ -2,6 +2,7 @@
 using System.Windows.Markup;
 
 using Vision.Desktop.Localization;
+using Vision.Desktop.Platform;
 using Vision.Desktop.ViewModels;
 
 namespace Vision.Desktop.Views;
@@ -10,7 +11,7 @@ public partial class MainWindow : Window
 {
     private const double MaximizedInset = 4;
 
-    private readonly MainViewModel _viewModel = new();
+    private readonly MainViewModel _viewModel = new(new WindowsPlatform());
 
     public MainWindow()
     {

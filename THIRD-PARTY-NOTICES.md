@@ -13,6 +13,18 @@ Vision korzysta z poniższych bibliotek i modeli. Każdy z nich podlega własnej
 | OpenCV | obróbka obrazu i wideo (biblioteka natywna) | Apache-2.0 | https://github.com/opencv/opencv |
 | CommunityToolkit.Mvvm | MVVM | MIT | https://github.com/CommunityToolkit/dotnet |
 
+## Dołączane do aplikacji macOS
+
+| Komponent | Zastosowanie | Licencja | Źródło |
+|---|---|---|---|
+| Avalonia | interfejs aplikacji | MIT | https://github.com/AvaloniaUI/Avalonia |
+| SkiaSharp, HarfBuzzSharp | rysowanie interfejsu (zależności Avalonia) | MIT | https://github.com/mono/SkiaSharp |
+| Robust Video Matting (model `rvm_mobilenetv3_fp32.onnx` oraz jego wersja o stałym rozmiarze `rvm_mobilenetv3_fp32_coreml.onnx`, utworzona skryptem `tools/make_coreml_model.py`) | wycinanie osoby z tła | GPL-3.0 | https://github.com/PeterL1n/RobustVideoMatting |
+| ONNX Runtime (CoreML) | uruchamianie modeli AI | MIT | https://github.com/microsoft/onnxruntime |
+| OpenCvSharp | obróbka obrazu i wideo | Apache-2.0 | https://github.com/shimat/opencvsharp |
+| OpenCV | obróbka obrazu i wideo (biblioteka natywna) | Apache-2.0 | https://github.com/opencv/opencv |
+| CommunityToolkit.Mvvm | MVVM | MIT | https://github.com/CommunityToolkit/dotnet |
+
 ## Dołączane do aplikacji Android
 
 | Komponent | Zastosowanie | Licencja | Źródło |

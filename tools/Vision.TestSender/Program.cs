@@ -5,14 +5,14 @@ using Vision.Protocol.Frames;
 
 if (args.Length < 2)
 {
-    Console.WriteLine("Użycie: Vision.TestSender <adres-ip> <plik.jpg>");
+    Console.WriteLine("Użycie: Vision.TestSender <adres-ip> <plik.jpg> [port]");
     return;
 }
 
 var jpeg = await File.ReadAllBytesAsync(args[1]);
 
 using var client = new TcpClient();
-await client.ConnectAsync(args[0], Ports.Frames);
+await client.ConnectAsync(args[0], args.Length > 2 ? int.Parse(args[2]) : Ports.Frames);
 await using var stream = client.GetStream();
 
 Console.WriteLine("Wysyłam klatki (Ctrl+C kończy)...");

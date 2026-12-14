@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- **macOS app** (Apple Silicon, macOS 14 or later) with the same backgrounds, teleport effects, phone connection and languages as on Windows. It uses OBS Virtual Camera as its virtual camera.
+- Code shared by both computer apps moved to `Vision.Core`.
+
 ## 2.1.0
 
 - **Support link** - "Buy me a coffee" button (buycoffee.to) in the desktop Settings, plus a Support section in the README.

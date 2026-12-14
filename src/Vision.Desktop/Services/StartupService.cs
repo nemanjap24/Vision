@@ -2,14 +2,14 @@ using Microsoft.Win32;
 
 namespace Vision.Desktop.Services;
 
-public static class StartupService
+public sealed class StartupService : IStartupService
 {
     private const string RunKey = @"Software\Microsoft\Windows\CurrentVersion\Run";
     private const string ValueName = "Vision";
 
     private static string Command => $"\"{Environment.ProcessPath}\"";
 
-    public static bool IsEnabled
+    public bool IsEnabled
     {
         get
         {
@@ -19,7 +19,7 @@ public static class StartupService
         }
     }
 
-    public static void SetEnabled(bool enabled)
+    public void SetEnabled(bool enabled)
     {
         using var key = Registry.CurrentUser.CreateSubKey(RunKey);
         if (enabled)

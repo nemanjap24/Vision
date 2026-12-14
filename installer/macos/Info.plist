@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key><string>Vision</string>
+    <key>CFBundleDisplayName</key><string>Vision</string>
+    <key>CFBundleIdentifier</key><string>io.github.nemanjap24.vision</string>
+    <key>CFBundleExecutable</key><string>Vision</string>
+    <key>CFBundleIconFile</key><string>Vision</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>@VERSION@</string>
+    <key>CFBundleVersion</key><string>@VERSION@</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>LSApplicationCategoryType</key><string>public.app-category.video</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSCameraUseContinuityCameraDeviceType</key><true/>
+    <key>NSCameraUsageDescription</key><string>Vision shows the camera picture and sends it to the virtual camera.</string>
+    <key>NSLocalNetworkUsageDescription</key><string>Vision receives video from your phone over the local network.</string>
+</dict>
+</plist>
