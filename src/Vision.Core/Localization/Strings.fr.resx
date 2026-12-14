@@ -116,7 +116,7 @@
   <data name="VirtualCam.Missing.Mac" xml:space="preserve"><value>Caméra virtuelle non configurée (OBS)</value></data>
   <data name="VirtualCam.CreateFailed.Mac" xml:space="preserve"><value>impossible de démarrer la caméra virtuelle OBS. OBS l'utilise-t-il ?</value></data>
   <data name="Camera.AccessDenied.Mac" xml:space="preserve"><value>pas d'accès à la caméra – vérifiez Réglages Système → Confidentialité et sécurité → Appareil photo</value></data>
-  <data name="Help.VirtualCamSetup.Mac" xml:space="preserve"><value>Configuration unique : installez OBS Studio, ouvrez-le, démarrez la caméra virtuelle, autorisez l'extension dans Réglages Système, puis quittez OBS.</value></data>
+  <data name="Help.VirtualCamSetup.Mac" xml:space="preserve"><value>Configuration unique : installez OBS Studio, ouvrez-le, démarrez la caméra virtuelle, autorisez l'extension dans Réglages Système, puis quittez OBS. Rouvrez ensuite Vision.</value></data>
   <data name="Help.VirtualCamPick.Mac" xml:space="preserve"><value>Dans Teams, Zoom ou Discord, choisissez la caméra « OBS Virtual Camera ».</value></data>
   <data name="Help.LocalCameraPrivacy.Mac" xml:space="preserve"><value>Pas d'image ? Autorisez Vision dans Réglages Système → Confidentialité et sécurité → Appareil photo.</value></data>
   <data name="Help.PhonePorts.Mac" xml:space="preserve"><value>Ports : 5002 (TCP, vidéo), 5001 (UDP, détection).</value></data>

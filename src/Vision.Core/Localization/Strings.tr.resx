@@ -116,7 +116,7 @@
   <data name="VirtualCam.Missing.Mac" xml:space="preserve"><value>Sanal kamera kurulmadı (OBS)</value></data>
   <data name="VirtualCam.CreateFailed.Mac" xml:space="preserve"><value>OBS sanal kamerası başlatılamadı. OBS onu kullanıyor olabilir mi?</value></data>
   <data name="Camera.AccessDenied.Mac" xml:space="preserve"><value>kameraya erişim yok – Sistem Ayarları → Gizlilik ve Güvenlik → Kamera bölümünü kontrol edin</value></data>
-  <data name="Help.VirtualCamSetup.Mac" xml:space="preserve"><value>Tek seferlik kurulum: OBS Studio'yu yükleyip açın, sanal kamerayı başlatın, Sistem Ayarları'nda uzantıya izin verin ve OBS'den çıkın.</value></data>
+  <data name="Help.VirtualCamSetup.Mac" xml:space="preserve"><value>Tek seferlik kurulum: OBS Studio'yu yükleyip açın, sanal kamerayı başlatın, Sistem Ayarları'nda uzantıya izin verin ve OBS'den çıkın. Ardından Vision'ı yeniden açın.</value></data>
   <data name="Help.VirtualCamPick.Mac" xml:space="preserve"><value>Teams, Zoom veya Discord'da “OBS Virtual Camera” kamerasını seçin.</value></data>
   <data name="Help.LocalCameraPrivacy.Mac" xml:space="preserve"><value>Görüntü yok mu? Sistem Ayarları → Gizlilik ve Güvenlik → Kamera bölümünde Vision'a izin verin.</value></data>
   <data name="Help.PhonePorts.Mac" xml:space="preserve"><value>Bağlantı noktaları: 5002 (TCP, video), 5001 (UDP, keşif).</value></data>

@@ -116,7 +116,7 @@
   <data name="VirtualCam.Missing.Mac" xml:space="preserve"><value>仮想カメラが未設定です (OBS)</value></data>
   <data name="VirtualCam.CreateFailed.Mac" xml:space="preserve"><value>OBS の仮想カメラを起動できませんでした。OBS が使用中ではありませんか？</value></data>
   <data name="Camera.AccessDenied.Mac" xml:space="preserve"><value>カメラにアクセスできません – システム設定 → プライバシーとセキュリティ → カメラ を確認してください</value></data>
-  <data name="Help.VirtualCamSetup.Mac" xml:space="preserve"><value>初回のみの設定：OBS Studio をインストールして開き、仮想カメラを開始し、システム設定で機能拡張を許可してから OBS を終了します。</value></data>
+  <data name="Help.VirtualCamSetup.Mac" xml:space="preserve"><value>初回のみの設定：OBS Studio をインストールして開き、仮想カメラを開始し、システム設定で機能拡張を許可してから OBS を終了します。その後、Vision を開き直してください。</value></data>
   <data name="Help.VirtualCamPick.Mac" xml:space="preserve"><value>Teams、Zoom、Discord で「OBS Virtual Camera」を選択してください。</value></data>
   <data name="Help.LocalCameraPrivacy.Mac" xml:space="preserve"><value>映像が出ない場合は、システム設定 → プライバシーとセキュリティ → カメラ で Vision を許可してください。</value></data>
   <data name="Help.PhonePorts.Mac" xml:space="preserve"><value>ポート：5002（TCP、映像）、5001（UDP、検出）。</value></data>

@@ -116,7 +116,7 @@
   <data name="VirtualCam.Missing.Mac" xml:space="preserve"><value>虚拟摄像头未设置 (OBS)</value></data>
   <data name="VirtualCam.CreateFailed.Mac" xml:space="preserve"><value>无法启动 OBS 虚拟摄像头。OBS 是否正在使用它？</value></data>
   <data name="Camera.AccessDenied.Mac" xml:space="preserve"><value>无法访问摄像头 – 请检查“系统设置”→“隐私与安全性”→“摄像头”</value></data>
-  <data name="Help.VirtualCamSetup.Mac" xml:space="preserve"><value>一次性设置：安装并打开 OBS Studio，启动虚拟摄像头，在“系统设置”中允许该扩展，然后退出 OBS。</value></data>
+  <data name="Help.VirtualCamSetup.Mac" xml:space="preserve"><value>一次性设置：安装并打开 OBS Studio，启动虚拟摄像头，在“系统设置”中允许该扩展，然后退出 OBS。然后重新打开 Vision。</value></data>
   <data name="Help.VirtualCamPick.Mac" xml:space="preserve"><value>在 Teams、Zoom 或 Discord 中选择“OBS Virtual Camera”摄像头。</value></data>
   <data name="Help.LocalCameraPrivacy.Mac" xml:space="preserve"><value>没有画面？请在“系统设置”→“隐私与安全性”→“摄像头”中允许 Vision。</value></data>
   <data name="Help.PhonePorts.Mac" xml:space="preserve"><value>端口：5002（TCP，视频）、5001（UDP，发现）。</value></data>

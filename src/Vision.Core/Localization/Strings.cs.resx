@@ -116,7 +116,7 @@
   <data name="VirtualCam.Missing.Mac" xml:space="preserve"><value>Virtuální kamera není nastavena (OBS)</value></data>
   <data name="VirtualCam.CreateFailed.Mac" xml:space="preserve"><value>virtuální kameru OBS se nepodařilo spustit. Nepoužívá ji OBS?</value></data>
   <data name="Camera.AccessDenied.Mac" xml:space="preserve"><value>bez přístupu ke kameře – zkontrolujte Nastavení systému → Soukromí a zabezpečení → Kamera</value></data>
-  <data name="Help.VirtualCamSetup.Mac" xml:space="preserve"><value>Jednorázové nastavení: nainstalujte OBS Studio, otevřete ho, spusťte virtuální kameru, povolte rozšíření v Nastavení systému a OBS ukončete.</value></data>
+  <data name="Help.VirtualCamSetup.Mac" xml:space="preserve"><value>Jednorázové nastavení: nainstalujte OBS Studio, otevřete ho, spusťte virtuální kameru, povolte rozšíření v Nastavení systému a OBS ukončete. Potom znovu otevřete Vision.</value></data>
   <data name="Help.VirtualCamPick.Mac" xml:space="preserve"><value>V Teams, Zoomu nebo Discordu vyberte kameru „OBS Virtual Camera“.</value></data>
   <data name="Help.LocalCameraPrivacy.Mac" xml:space="preserve"><value>Není obraz? Povolte Vision v Nastavení systému → Soukromí a zabezpečení → Kamera.</value></data>
   <data name="Help.PhonePorts.Mac" xml:space="preserve"><value>Porty: 5002 (TCP, video), 5001 (UDP, vyhledávání).</value></data>

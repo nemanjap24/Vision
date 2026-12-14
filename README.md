@@ -44,7 +44,7 @@ Vision streams video from your phone's camera over Wi-Fi to your computer, where
 The macOS app has the same features as the Windows one. The differences:
 
 - **Requirements:** Apple Silicon, macOS 14 or later.
-- **Virtual camera:** Vision sends video to the camera that ships with [OBS Studio](https://obsproject.com) (version 30 or later). One-time setup: install OBS, open it, click **Start Virtual Camera**, allow the extension in System Settings, then quit OBS. Choose **OBS Virtual Camera** in Teams, Zoom or Discord. OBS and Vision cannot feed the camera at the same time, and Vision cannot show whether an app is using it.
+- **Virtual camera:** Vision sends video to the camera that ships with [OBS Studio](https://obsproject.com) (version 30 or later). One-time setup: install OBS, open it, click **Start Virtual Camera**, allow the extension in *System Settings → General → Login Items & Extensions → Camera Extensions*, then quit OBS and reopen Vision. Choose **OBS Virtual Camera** in Teams, Zoom or Discord. OBS and Vision cannot feed the camera at the same time, and Vision cannot show whether an app is using it.
 - **Camera access:** macOS asks the first time you select a camera. You can change it later in *System Settings → Privacy & Security → Camera*.
 - **Phone:** video arrives on TCP port 5002, because AirPlay Receiver uses 5000. The phone finds the port by itself.
 - **Background removal** runs on the GPU through CoreML, or on the CPU.
